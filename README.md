@@ -1,1 +1,1 @@
-Some python scripts and binaries i made more convenience
+Some python scripts and binaries i made for convenience
